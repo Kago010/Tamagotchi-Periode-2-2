@@ -1,0 +1,67 @@
+:root{
+    --primarycolor: rgb(193, 146, 36);
+    --mainbackgroundcolor: rgb(39, 157, 177);
+    --hungerbarbackgroundcolor: rgb(170, 121, 4);
+    --hungerbarcolor: rgb(156, 116, 21);
+    --thirstbarbackgroundcolor: rgb(56, 195, 223);
+    --thirstbarcolor: rgb(81, 165, 186);
+    --happybarbackgroundcolor: rgb(15, 167, 76);
+    --happybarcolor: rgb(18, 134, 66);
+    --hungerbardecaycolor: rgb(148, 27, 27);
+}
+body{
+    font-style: italic;
+}
+header{
+    background-color: var(--primarycolor);
+    border: 2px solid black;
+}
+header > h1{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+}
+main{
+    background-color: var(--mainbackgroundcolor);
+    border: 2px solid black;
+}
+.yourpet{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.yourpet > img{
+    border: 2px solid black;
+    height: 20%;
+    width: 20%;
+}
+footer{
+    background-color: var(--primarycolor);
+    border: 2px solid black;
+}
+.hungerbar,.happybar,.thirstbar{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+}
+.hungerbar{
+    background-color: var(--hungerbarbackgroundcolor);
+    border: 2px solid black;
+    width: 300px;
+    margin-top: 2rem;
+}
+.thirstbar{
+    background-color: var(--thirstbarbackgroundcolor);
+    border: 2px solid black;
+    width: 20%;
+}
+.happybar{
+    background-color: var(--happybarbackgroundcolor);
+    border: 2px solid black;
+    width: 20%;
+}
+footer > img{
+    display: flex;
+    width: 10%;
+}
